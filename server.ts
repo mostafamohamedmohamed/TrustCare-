@@ -6,7 +6,6 @@ import { GoogleGenAI } from '@google/genai';
 import dotenv from 'dotenv';
 import express, { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
-import { createServer as createViteServer } from 'vite';
 import { WebSocketServer, WebSocket } from 'ws';
 import * as XLSX from 'xlsx';
 
@@ -2169,6 +2168,7 @@ export async function createApp(options: { serveFrontend?: boolean } = {}) {
   // ---- VITE DEV MIDDLEWARE / PRODUCTION STATIC ----
   if (options.serveFrontend !== false) {
     if (process.env.NODE_ENV !== 'production') {
+      const { createServer: createViteServer } = await import('vite');
       const vite = await createViteServer({
         server: { middlewareMode: true },
         appType: 'spa',
