@@ -1,6 +1,6 @@
 import type { Request, Response } from 'express';
 
-type CreateApp = typeof import('../server').createApp;
+type CreateApp = typeof import('../server.ts').createApp;
 let appPromise: ReturnType<CreateApp> | undefined;
 
 export default async function handler(req: Request, res: Response) {
@@ -19,7 +19,7 @@ export default async function handler(req: Request, res: Response) {
     const queryString = query.toString();
     req.url = `/api/${apiPath}${queryString ? `?${queryString}` : ''}`;
 
-    appPromise ??= import('../server').then(({ createApp }) => createApp({ serveFrontend: false }));
+    appPromise ??= import('../server.ts').then(({ createApp }) => createApp({ serveFrontend: false }));
     const { app } = await appPromise;
     return app(req, res);
   } catch (error) {
