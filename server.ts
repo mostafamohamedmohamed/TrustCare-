@@ -1039,7 +1039,7 @@ function broadcastWs(payload: Record<string, unknown>, room?: string) {
   });
 }
 
-async function startServer() {
+export async function createApp(options: { serveFrontend?: boolean } = {}) {
   const app = express();
   app.disable('x-powered-by');
   app.use(express.json({ limit: '1mb' }));
@@ -2167,26 +2167,28 @@ async function startServer() {
   });
 
   // ---- VITE DEV MIDDLEWARE / PRODUCTION STATIC ----
-  if (process.env.NODE_ENV !== 'production') {
-    const vite = await createViteServer({
-      server: { middlewareMode: true },
-      appType: 'spa',
-    });
-    app.use(vite.middlewares);
-  } else {
-    const distPath = path.resolve(process.cwd(), 'dist');
-    app.use(express.static(distPath));
-    app.get('*', (_req, res) => {
-      res.sendFile(path.resolve(distPath, 'index.html'));
-    });
+  if (options.serveFrontend !== false) {
+    if (process.env.NODE_ENV !== 'production') {
+      const vite = await createViteServer({
+        server: { middlewareMode: true },
+        appType: 'spa',
+      });
+      app.use(vite.middlewares);
+    } else {
+      const distPath = path.resolve(process.cwd(), 'dist');
+      app.use(express.static(distPath));
+      app.get('*', (_req, res) => {
+        res.sendFile(path.resolve(distPath, 'index.html'));
+      });
+    }
   }
 
+  return { app, httpServer };
+}
+
+export async function startServer() {
+  const { httpServer } = await createApp();
   httpServer.listen(PORT, '0.0.0.0', () => {
     console.log(`Alderwood Medical Clinic server running on http://localhost:${PORT}`);
   });
 }
-
-startServer().catch((err) => {
-  console.error('Failed to start server:', err);
-  process.exit(1);
-});
