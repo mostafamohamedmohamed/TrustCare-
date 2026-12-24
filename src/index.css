@@ -1,0 +1,231 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Fraunces", "IBM Plex Sans Arabic", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-clinic-canvas: var(--theme-canvas);
+  --color-clinic-surface: var(--theme-surface);
+  --color-clinic-stone: var(--theme-stone);
+  --color-clinic-border: var(--theme-border);
+  --color-clinic-ink: var(--theme-ink);
+  --color-clinic-muted: var(--theme-muted);
+  --color-clinic-pine: var(--theme-accent);
+  --color-clinic-pine-dark: var(--theme-accent-hover);
+  --color-clinic-sage: var(--theme-accent-soft);
+}
+
+/* Default: Alabaster Pine */
+:root,
+[data-theme="pine"] {
+  --theme-canvas: #FAFAF8;
+  --theme-surface: #FFFFFF;
+  --theme-stone: #F2F1EC;
+  --theme-border: #E4E2DA;
+  --theme-ink: #1C2423;
+  --theme-muted: #5A6562;
+  --theme-accent: #134E4A;
+  --theme-accent-hover: #0F3D3A;
+  --theme-accent-soft: #E6EFED;
+  --theme-accent-fg: #FFFFFF;
+}
+
+/* Theme 2: Desert Sand (Warm Gulf Editorial) */
+[data-theme="sand"] {
+  --theme-canvas: #FAF6F0;
+  --theme-surface: #FFFFFF;
+  --theme-stone: #F1EAE0;
+  --theme-border: #E2D5C5;
+  --theme-ink: #29211A;
+  --theme-muted: #6B5C4E;
+  --theme-accent: #7C4D25;
+  --theme-accent-hover: #623B1B;
+  --theme-accent-soft: #F3E8DC;
+  --theme-accent-fg: #FFFFFF;
+}
+
+/* Theme 3: Royal Sapphire (Modern Executive Medical) */
+[data-theme="sapphire"] {
+  --theme-canvas: #F7F9FC;
+  --theme-surface: #FFFFFF;
+  --theme-stone: #EEF2F8;
+  --theme-border: #D9E1EE;
+  --theme-ink: #142136;
+  --theme-muted: #4F607A;
+  --theme-accent: #1B4278;
+  --theme-accent-hover: #13315C;
+  --theme-accent-soft: #E6EEF9;
+  --theme-accent-fg: #FFFFFF;
+}
+
+/* Theme 4: Midnight Slate (Dark Mode) */
+[data-theme="midnight"] {
+  --theme-canvas: #0E1413;
+  --theme-surface: #151E1D;
+  --theme-stone: #1B2725;
+  --theme-border: #263532;
+  --theme-ink: #EFF4F3;
+  --theme-muted: #9FB0AC;
+  --theme-accent: #2A8C82;
+  --theme-accent-hover: #21736B;
+  --theme-accent-soft: #1B3633;
+  --theme-accent-fg: #FFFFFF;
+}
+
+/* Seamless theme token remapping for existing Tailwind clinic hex utilities */
+.theme-root .bg-\[\#FAFAF8\] {
+  background-color: var(--theme-canvas);
+}
+.theme-root .bg-\[\#FAFAF8\]\/95 {
+  background-color: color-mix(in srgb, var(--theme-canvas) 95%, transparent);
+}
+.theme-root .bg-white {
+  background-color: var(--theme-surface);
+}
+.theme-root .bg-white\/70 {
+  background-color: color-mix(in srgb, var(--theme-surface) 70%, transparent);
+}
+.theme-root .bg-white\/60 {
+  background-color: color-mix(in srgb, var(--theme-surface) 60%, transparent);
+}
+.theme-root .bg-\[\#F2F1EC\] {
+  background-color: var(--theme-stone);
+}
+.theme-root .border-\[\#E4E2DA\] {
+  border-color: var(--theme-border);
+}
+.theme-root .text-\[\#1C2423\] {
+  color: var(--theme-ink);
+}
+.theme-root .text-\[\#5A6562\] {
+  color: var(--theme-muted);
+}
+.theme-root .bg-\[\#134E4A\] {
+  background-color: var(--theme-accent);
+}
+.theme-root .hover\:bg-\[\#0F3D3A\]:hover {
+  background-color: var(--theme-accent-hover);
+}
+.theme-root .text-\[\#134E4A\] {
+  color: var(--theme-accent);
+}
+.theme-root .bg-\[\#E6EFED\],
+.theme-root .bg-\[\#E6EFED\]\/50 {
+  background-color: var(--theme-accent-soft);
+}
+.theme-root .border-\[\#134E4A\] {
+  border-color: var(--theme-accent);
+}
+.theme-root .fill-\[\#134E4A\] {
+  fill: var(--theme-accent);
+}
+.theme-root .divide-\[\#E4E2DA\] > :not(:last-child) {
+  border-color: var(--theme-border);
+}
+.theme-root .hover\:bg-white:hover {
+  background-color: var(--theme-surface);
+}
+.theme-root .hover\:bg-\[\#FAFAF8\]:hover {
+  background-color: var(--theme-canvas);
+}
+.theme-root .hover\:text-\[\#1C2423\]:hover {
+  color: var(--theme-ink);
+}
+.theme-root .hover\:border-\[\#134E4A\]:hover {
+  border-color: var(--theme-accent);
+}
+/* Keep white buttons/pills crisp on accent and intentionally dark carousel bands */
+.theme-root .bg-\[\#134E4A\] .bg-white,
+.theme-root .bg-\[\#141D1B\] .bg-white,
+.theme-root .bg-\[\#162321\] .bg-white {
+  background-color: #FFFFFF;
+}
+
+.theme-root .bg-white\/90 {
+  background-color: color-mix(in srgb, var(--theme-surface) 90%, transparent);
+}
+
+/* Simple Snap Scroll (FullPage.js-style) */
+html.snap-scroll-active {
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 72px;
+}
+
+html.snap-scroll-active .snap-section {
+  scroll-snap-align: start;
+  scroll-margin-top: 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.snap-scroll-active {
+    scroll-behavior: auto;
+  }
+}
+
+/* Arabic font harmony when RTL */
+html[dir="rtl"] body,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .font-serif {
+  font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--theme-canvas);
+    color: var(--theme-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--theme-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}
+
+@keyframes testimonials-loop {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-testimonials-loop {
+  animation: testimonials-loop 36s linear infinite;
+}
+
+.animate-testimonials-loop:hover,
+.animate-testimonials-loop.is-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-testimonials-loop {
+    animation: none;
+  }
+}

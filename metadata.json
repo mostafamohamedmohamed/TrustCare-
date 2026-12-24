@@ -1,0 +1,6 @@
+{
+  "name": "Alderwood Medical Clinic",
+  "description": "A complete medical clinic website, role-based admin dashboard, and patient mobile companion app with real-time booking, Google Maps directions, WebSocket telehealth, and billing exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

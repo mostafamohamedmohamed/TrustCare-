@@ -1,0 +1,436 @@
+{
+  "staff": [],
+  "appointments": [
+    {
+      "id": "apt-101",
+      "patientId": "pat-1",
+      "patientName": "Claire Henderson",
+      "patientMobile": "+1 (415) 555-0142",
+      "patientEmail": "claire.henderson@example.com",
+      "doctorId": "doc-jenkins",
+      "doctorName": "Dr. Layla Haddad",
+      "serviceId": "srv-general",
+      "serviceName": "General Consultation",
+      "date": "2026-12-24",
+      "time": "09:30",
+      "status": "Confirmed",
+      "source": "Website",
+      "notes": "Thyroid follow-up and energy levels check.",
+      "price": 120,
+      "paymentStatus": "Paid",
+      "paymentMethod": "Card",
+      "confirmationLog": {
+        "smsSent": true,
+        "emailSent": true,
+        "timestamp": "2026-12-24T10:19:37.884Z",
+        "referenceCode": "AW-48291"
+      },
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-102",
+      "patientId": "pat-2",
+      "patientName": "David Morales",
+      "patientMobile": "+1 (415) 555-0188",
+      "patientEmail": "david.morales@example.com",
+      "doctorId": "doc-tanaka",
+      "doctorName": "Dr. Tariq Al-Mansour",
+      "serviceId": "srv-cardio",
+      "serviceName": "Cardiology Screening & ECG",
+      "date": "2026-12-24",
+      "time": "10:30",
+      "status": "Completed",
+      "source": "Admin Desk",
+      "notes": "Annual ECG and blood pressure titration.",
+      "price": 240,
+      "paymentStatus": "Paid",
+      "paymentMethod": "Card",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-103",
+      "patientId": "pat-5",
+      "patientName": "Amira Patel",
+      "patientMobile": "+1 (415) 555-0177",
+      "patientEmail": "amira.patel@example.com",
+      "doctorId": "doc-jenkins",
+      "doctorName": "Dr. Layla Haddad",
+      "serviceId": "srv-telehealth",
+      "serviceName": "Remote Video Consultation",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "status": "Confirmed",
+      "source": "Mobile App",
+      "notes": "Vitamin D panel review over video.",
+      "price": 85,
+      "paymentStatus": "Paid",
+      "paymentMethod": "Apple Pay",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-104",
+      "patientId": "pat-3",
+      "patientName": "Hannah Park",
+      "patientMobile": "+1 (415) 555-0194",
+      "patientEmail": "hannah.park@example.com",
+      "doctorId": "doc-roberts",
+      "doctorName": "Dr. Nadia Karim",
+      "serviceId": "srv-pediatrics",
+      "serviceName": "Pediatric Wellness & Care",
+      "date": "2026-12-24",
+      "time": "15:00",
+      "status": "Pending",
+      "source": "Website",
+      "notes": "4-year well-child exam for Leo.",
+      "price": 135,
+      "paymentStatus": "Unpaid",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-105",
+      "patientId": "pat-4",
+      "patientName": "Nathan Brooks",
+      "patientMobile": "+1 (415) 555-0126",
+      "patientEmail": "nathan.brooks@example.com",
+      "doctorId": "doc-turner",
+      "doctorName": "Dr. Rami Khoury",
+      "serviceId": "srv-whitening",
+      "serviceName": "Teeth Whitening & Aesthetics",
+      "date": "2026-12-25",
+      "time": "11:00",
+      "status": "Confirmed",
+      "source": "Website",
+      "price": 340,
+      "paymentStatus": "Paid",
+      "paymentMethod": "Card",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-106",
+      "patientId": "pat-2",
+      "patientName": "David Morales",
+      "patientMobile": "+1 (415) 555-0188",
+      "patientEmail": "david.morales@example.com",
+      "doctorId": "doc-tanaka",
+      "doctorName": "Dr. Tariq Al-Mansour",
+      "serviceId": "srv-lab",
+      "serviceName": "Laboratory Diagnostics",
+      "date": "2026-12-26",
+      "time": "09:00",
+      "status": "Confirmed",
+      "source": "Mobile App",
+      "price": 95,
+      "paymentStatus": "Unpaid",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-107",
+      "patientId": "pat-1",
+      "patientName": "Claire Henderson",
+      "patientMobile": "+1 (415) 555-0142",
+      "patientEmail": "claire.henderson@example.com",
+      "doctorId": "doc-jenkins",
+      "doctorName": "Dr. Layla Haddad",
+      "serviceId": "srv-executive",
+      "serviceName": "Annual Preventive Checkup",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "status": "Cancelled",
+      "source": "Website",
+      "notes": "Patient requested reschedule to next month.",
+      "price": 290,
+      "paymentStatus": "Unpaid",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    },
+    {
+      "id": "apt-108",
+      "patientId": "pat-4",
+      "patientName": "Nathan Brooks",
+      "patientMobile": "+1 (415) 555-0126",
+      "patientEmail": "nathan.brooks@example.com",
+      "doctorId": "doc-turner",
+      "doctorName": "Dr. Rami Khoury",
+      "serviceId": "srv-dental-consult",
+      "serviceName": "Restorative Dental Consultation",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "status": "Completed",
+      "source": "Admin Desk",
+      "price": 150,
+      "paymentStatus": "Paid",
+      "paymentMethod": "Cash",
+      "createdAt": "2026-12-24T10:19:37.884Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat-1",
+      "fullName": "Claire Henderson",
+      "mobile": "+1 (415) 555-0142",
+      "email": "claire.henderson@example.com",
+      "dob": "1988-04-12",
+      "bloodGroup": "A+",
+      "allergies": [
+        "Penicillin"
+      ],
+      "insuranceProvider": "BlueCross BlueShield",
+      "lastVisit": "2026-12-24",
+      "totalVisits": 6,
+      "medicalHistory": [
+        "Mild hypothyroidism (managed 2023)",
+        "Seasonal allergic rhinitis"
+      ],
+      "createdAt": "2024-03-10T09:00:00Z"
+    },
+    {
+      "id": "pat-2",
+      "fullName": "David Morales",
+      "mobile": "+1 (415) 555-0188",
+      "email": "david.morales@example.com",
+      "dob": "1979-11-28",
+      "bloodGroup": "O+",
+      "allergies": [
+        "None known"
+      ],
+      "insuranceProvider": "Aetna Health",
+      "lastVisit": "2026-12-24",
+      "totalVisits": 4,
+      "medicalHistory": [
+        "Elevated LDL cholesterol",
+        "Baseline ECG normal (2025)"
+      ],
+      "createdAt": "2024-09-14T11:30:00Z"
+    },
+    {
+      "id": "pat-3",
+      "fullName": "Hannah Park",
+      "mobile": "+1 (415) 555-0194",
+      "email": "hannah.park@example.com",
+      "dob": "1991-07-05",
+      "bloodGroup": "B+",
+      "allergies": [
+        "Shellfish"
+      ],
+      "insuranceProvider": "Cigna Healthcare",
+      "lastVisit": "2026-12-23",
+      "totalVisits": 8,
+      "medicalHistory": [
+        "Pediatric guardian for Leo Park (age 4)",
+        "Routine wellness"
+      ],
+      "createdAt": "2023-06-21T14:00:00Z"
+    },
+    {
+      "id": "pat-4",
+      "fullName": "Nathan Brooks",
+      "mobile": "+1 (415) 555-0126",
+      "email": "nathan.brooks@example.com",
+      "dob": "1985-02-19",
+      "bloodGroup": "AB-",
+      "allergies": [
+        "None known"
+      ],
+      "insuranceProvider": "Delta Dental Premier",
+      "lastVisit": "2026-12-21",
+      "totalVisits": 3,
+      "medicalHistory": [
+        "Enamel sensitivity check",
+        "Routine dental prophylaxis"
+      ],
+      "createdAt": "2025-01-08T10:15:00Z"
+    },
+    {
+      "id": "pat-5",
+      "fullName": "Amira Patel",
+      "mobile": "+1 (415) 555-0177",
+      "email": "amira.patel@example.com",
+      "dob": "1994-09-30",
+      "bloodGroup": "O-",
+      "allergies": [
+        "Sulfa drugs"
+      ],
+      "insuranceProvider": "UnitedHealthcare",
+      "lastVisit": "2026-12-24",
+      "totalVisits": 2,
+      "medicalHistory": [
+        "Migraine management",
+        "Vitamin D insufficiency"
+      ],
+      "createdAt": "2026-12-02T15:00:00Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx-1",
+      "patientId": "pat-1",
+      "doctorId": "doc-jenkins",
+      "doctorName": "Dr. Layla Haddad",
+      "date": "2026-12-23",
+      "medication": "Levothyroxine Sodium",
+      "dosage": "50 mcg",
+      "frequency": "Once daily before breakfast",
+      "duration": "90 days (2 refills)",
+      "notes": "Recheck TSH panel in 8 weeks."
+    },
+    {
+      "id": "rx-2",
+      "patientId": "pat-2",
+      "doctorId": "doc-tanaka",
+      "doctorName": "Dr. Tariq Al-Mansour",
+      "date": "2026-12-24",
+      "medication": "Rosuvastatin",
+      "dosage": "10 mg",
+      "frequency": "Once daily in the evening",
+      "duration": "90 days (1 refill)",
+      "notes": "Pair with Mediterranean dietary guidance."
+    },
+    {
+      "id": "rx-3",
+      "patientId": "pat-5",
+      "doctorId": "doc-jenkins",
+      "doctorName": "Dr. Layla Haddad",
+      "date": "2026-12-21",
+      "medication": "Cholecalciferol (Vitamin D3)",
+      "dosage": "2000 IU",
+      "frequency": "Once daily with meal",
+      "duration": "60 days",
+      "notes": "Follow-up lab draw scheduled."
+    }
+  ],
+  "clinicalNotes": [
+    {
+      "id": "note-1",
+      "patientId": "pat-1",
+      "doctorName": "Dr. Layla Haddad",
+      "date": "2026-12-23",
+      "summary": "Energy markedly improved on current dosage. Blood pressure 114/72, resting HR 68 bpm. Continue current regimen."
+    },
+    {
+      "id": "note-2",
+      "patientId": "pat-2",
+      "doctorName": "Dr. Tariq Al-Mansour",
+      "date": "2026-12-24",
+      "summary": "12-lead ECG sinus rhythm, no ST changes. Discussed aerobic targets (150 min/week) and repeat lipid panel in 12 weeks."
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNumber": "INV-2026-1041",
+      "patientId": "pat-1",
+      "patientName": "Claire Henderson",
+      "appointmentId": "apt-101",
+      "items": [
+        {
+          "description": "General Consultation",
+          "quantity": 1,
+          "unitPrice": 120
+        }
+      ],
+      "subtotal": 120,
+      "tax": 0,
+      "total": 120,
+      "status": "Paid",
+      "paymentMethod": "Card",
+      "issuedAt": "2026-12-24",
+      "paidAt": "2026-12-24"
+    },
+    {
+      "id": "inv-2",
+      "invoiceNumber": "INV-2026-1042",
+      "patientId": "pat-2",
+      "patientName": "David Morales",
+      "appointmentId": "apt-102",
+      "items": [
+        {
+          "description": "Cardiology Screening & ECG",
+          "quantity": 1,
+          "unitPrice": 240
+        },
+        {
+          "description": "Lipid Panel Blood Draw",
+          "quantity": 1,
+          "unitPrice": 55
+        }
+      ],
+      "subtotal": 295,
+      "tax": 0,
+      "total": 295,
+      "status": "Paid",
+      "paymentMethod": "Card",
+      "issuedAt": "2026-12-24",
+      "paidAt": "2026-12-24"
+    },
+    {
+      "id": "inv-3",
+      "invoiceNumber": "INV-2026-1043",
+      "patientId": "pat-5",
+      "patientName": "Amira Patel",
+      "appointmentId": "apt-103",
+      "items": [
+        {
+          "description": "Remote Video Consultation",
+          "quantity": 1,
+          "unitPrice": 85
+        }
+      ],
+      "subtotal": 85,
+      "tax": 0,
+      "total": 85,
+      "status": "Paid",
+      "paymentMethod": "Apple Pay",
+      "issuedAt": "2026-12-24",
+      "paidAt": "2026-12-24"
+    },
+    {
+      "id": "inv-4",
+      "invoiceNumber": "INV-2026-1044",
+      "patientId": "pat-3",
+      "patientName": "Hannah Park",
+      "appointmentId": "apt-104",
+      "items": [
+        {
+          "description": "Pediatric Wellness & Care",
+          "quantity": 1,
+          "unitPrice": 135
+        }
+      ],
+      "subtotal": 135,
+      "tax": 0,
+      "total": 135,
+      "status": "Pending",
+      "paymentMethod": "Unpaid",
+      "issuedAt": "2026-12-24"
+    },
+    {
+      "id": "inv-5",
+      "invoiceNumber": "INV-2026-1045",
+      "patientId": "pat-4",
+      "patientName": "Nathan Brooks",
+      "appointmentId": "apt-105",
+      "items": [
+        {
+          "description": "Teeth Whitening & Aesthetics",
+          "quantity": 1,
+          "unitPrice": 340
+        }
+      ],
+      "subtotal": 340,
+      "tax": 0,
+      "total": 340,
+      "status": "Paid",
+      "paymentMethod": "Card",
+      "issuedAt": "2026-12-25",
+      "paidAt": "2026-12-24"
+    }
+  ],
+  "contactMessages": [
+    {
+      "id": "msg-1",
+      "name": "Laura Simmons",
+      "mobile": "+1 (415) 555-0163",
+      "message": "Do you accept Cigna Open Access Plus for annual executive physicals?",
+      "createdAt": "2026-12-24T05:19:37.884Z"
+    }
+  ]
+}
