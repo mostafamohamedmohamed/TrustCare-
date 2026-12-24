@@ -9,6 +9,7 @@ import jwt from 'jsonwebtoken';
 import { createServer as createViteServer } from 'vite';
 import { WebSocketServer, WebSocket } from 'ws';
 import * as XLSX from 'xlsx';
+import { pathToFileURL } from 'node:url';
 
 dotenv.config();
 
@@ -2193,7 +2194,10 @@ async function startServer() {
   });
 }
 
-if (!process.env.VERCEL) {
+const directExecution =
+  process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (directExecution) {
   startServer().catch((err) => {
     console.error('Failed to start server:', err);
     process.exit(1);
